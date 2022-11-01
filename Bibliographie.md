@@ -1,8 +1,8 @@
 | URL | Description |
 | ----------- | ----------- |
 | https://aws.amazon.com/rekognition/ | Page d'accueil de l'outil rekognition de AWS|
-| https://docs.aws.amazon.com/rekognition/latest/dg/labels.html |  |
-| https://aws.amazon.com/s3/ |  |
+| https://docs.aws.amazon.com/rekognition/latest/dg/labels.html | Explication de ce que sont les labels/tags dans rekognition et de la manière qu'ils sont générés |
+| https://aws.amazon.com/s3/ | Page d'accueil de l'outil de stockage S3 de AWS |
 | https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html | Explication de ce qu'est le S3 d'Amazon |
 | https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/examples-s3-buckets.html |  |
 | https://docs.aws.amazon.com/AmazonS3/latest/userguide/ShareObjectPreSignedURL.html |  |
