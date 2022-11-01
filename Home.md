@@ -1,1 +1,1 @@
-Welcome to the AMT-Labo2 wiki!
+# Welcome to the AMT-Labo2 wiki!
