@@ -4,8 +4,6 @@
 - Variable et attributs : utilisation du camelCase avec une minuscule au début.  
 - Constante et singleton : tout le nom est en majuscule
 
-convention de nommage : camelCase  avec maj au début pour classe et méthode et fonction, minuscule pour les variable et attribut 
-
-pour les test :   
-Nom de la classe de test : \<NomDeLaClasseTestee\>Test  
-Nom de la méthode de test : test\<NomDeLaMethode\>
+## Nommage pour les tests JUnit:
+- Nom des classes de test :  ajouter "Test" à la fin du nom de la classe testée. Exemple : \<NomDeLaClasseTestee\>Test  
+- Nom des méthodes de test : ajouter "test" au début du nom de la méthode/fonctionnalité testée. Exemple : test\<NomDeLaMethode\>
