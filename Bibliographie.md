@@ -1,1 +1,17 @@
-TO DO
+| URL | Description |
+| ----------- | ----------- |
+| https://aws.amazon.com/rekognition/ | Page d'accueil de l'outil rekognition de AWS|
+| https://docs.aws.amazon.com/rekognition/latest/dg/labels.html |  |
+| https://aws.amazon.com/s3/ |  |
+| https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html | Explication de ce qu'est le S3 d'Amazon |
+| https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/examples-s3-buckets.html |  |
+| https://docs.aws.amazon.com/AmazonS3/latest/userguide/ShareObjectPreSignedURL.html |  |
+| https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html |  |
+| https://aws.amazon.com/cli/ |  |
+| https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-files.html |  |
+| https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html |  |
+| https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html |  |
+| https://nvie.com/posts/a-successful-git-branching-model/ |  |
+| https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow |  |
+| https://maven.apache.org/install.html |  |
+| https://nicolas-glassey.gitbook.io/amt-backlog/2022-2023/roadmap/sem-5-6-7/labos| Gitbook contenant les demandes de livrable et des informations sur comment atteindre le but
