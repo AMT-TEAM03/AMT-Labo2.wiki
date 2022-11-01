@@ -9,3 +9,4 @@ La stratégie adoptée dans ce projet est une stratégie se basant sur [gitflow]
 - Les features branch doivent avoir comme parent la branche develop. 
 - Il est fortement déconseillé de travaillé à partir d'une branche dont le parent est une feature branch.
 - Les feature branch ne doivent jamais avoir pour parent direct la branche main.
+- Une fois la branche merge avec develop, la branche doit être supprimée.
