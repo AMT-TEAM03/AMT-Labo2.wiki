@@ -2,3 +2,4 @@
 - Apache Maven
 - Junit pour les test unitaires
 - AWS java SDK
+- GSON
