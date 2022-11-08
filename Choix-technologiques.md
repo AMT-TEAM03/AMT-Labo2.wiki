@@ -1,5 +1,15 @@
-- java 11
+- Java
+    - Java -> langage imposé par l'école
 - Apache Maven
+    - Un des moyens les plus simple et les plus répandu pour gérer les dépendances
 - Junit pour les test unitaires
+    - Framework de test très répandu, donc grosse communauté et beaucoup de questions on déjà été posées
 - AWS java SDK
-- GSON
+    - Imposé par le langage et par l'utilisation d'AWS
+- Librairie GSON :  
+    - Simplicité pour sérialiser/désérialiser les Json simples
+    - Très simple de désérialiser un Json dans un objet (data binding)
+    - Nécessite une structure de classe spécifique au Json traité pour faire du data binding
+- Maven Shade plugin 
+    - Plugin très recommandé sur internet
+    - Plugin déjà utilisé par le passé
