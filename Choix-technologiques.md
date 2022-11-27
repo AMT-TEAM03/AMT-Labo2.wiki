@@ -1,10 +1,10 @@
-- Java
+- Java (version 11)
     - Java -> langage imposé par l'école
 - Apache Maven
     - Un des moyens les plus complets et les plus répandu pour gérer les dépendances
 - Junit pour les test unitaires
     - Framework de test très répandu, donc grosse communauté et beaucoup de questions ont déjà été posées
-- AWS java SDK
+- AWS java SDK (Version 2.17.293)
     - Imposé par le langage et par l'utilisation d'AWS
 - Librairie GSON :  
     - Simplicité pour sérialiser/désérialiser les Json simples
