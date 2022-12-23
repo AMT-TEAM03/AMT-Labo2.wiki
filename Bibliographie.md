@@ -14,4 +14,5 @@
 | https://nvie.com/posts/a-successful-git-branching-model/ | Eplications sur les bonnes pratiques pour la gestion des branches |
 | https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow | introduction à Gitflow |
 | https://maven.apache.org/install.html | Page de téléchargement de maven |
-| https://nicolas-glassey.gitbook.io/amt-backlog/2022-2023/roadmap/sem-5-6-7/labos| Gitbook contenant les demandes de livrable et des informations sur comment atteindre le but
+| https://nicolas-glassey.gitbook.io/amt-backlog/2022-2023/roadmap/sem-5-6-7/labos| Gitbook contenant les demandes de livrable et des informations sur comment atteindre le but |
+| https://spring.io/projects/spring-framework | Documentation sur le framework spring boot |
