@@ -1,15 +1,23 @@
-- Java (version 11)
-    - Java -> langage imposé par l'école
+- Java (version 18)
+    - Java -> langage imposé par l'école. La version 18 a été utilisée pour bénéficier de toute les fonctionnalité des librairies que nous utilisons.
 - Apache Maven
     - Un des moyens les plus complets et les plus répandu pour gérer les dépendances
 - Junit pour les test unitaires
     - Framework de test très répandu, donc grosse communauté et beaucoup de questions ont déjà été posées
 - AWS java SDK (Version 2.17.293)
     - Imposé par le langage et par l'utilisation d'AWS
-- Librairie GSON :  
-    - Simplicité pour sérialiser/désérialiser les Json simples
-    - Très simple de désérialiser un Json dans un objet (data binding)
-    - Nécessite une structure de classe spécifique au Json traité pour faire du data binding, ou l'utilisation de décorateurs (mapping)
+- Librairie Jackson :  
+    - Librairie utilisée par spring-boot pour convertir des objets java en json pour ses réponses.
+    - Simplicité d'utilisation
+    - Très utilisé, donc très facile de trouver de la documentation, de l'aide et des exemples
 - Maven Shade plugin 
+    - Permet de créer des jar fonctionnel en ajoutant les dépendances nécessaires au bon fonctionnement du programme
     - Plugin très recommandé sur internet
     - Plugin déjà utilisé par le passé
+- Unirest
+    - facilite grandement la création de requête HTTP 
+    - Simple d'utilisation 
+    - Librairie déjà utilisée par le passé
+- Lombok
+    - Permet de générer les getter/setter automatiquement 
+    - Vu dans la doc du test 2
