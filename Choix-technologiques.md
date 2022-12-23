@@ -21,3 +21,6 @@
 - Lombok
     - Permet de générer les getter/setter automatiquement 
     - Vu dans la doc du test 2
+- SpringBoot
+    - Framework conseillé pour la création des API
+    - Permet de simplifié la création des endpoint
