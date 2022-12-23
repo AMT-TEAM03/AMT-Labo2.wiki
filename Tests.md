@@ -1,2 +1,2 @@
 # Spécificité des tests
-Pour les tests de ObjectManager, nous utilisons [Assumptions.assumeTrue](https://junit.org/junit5/docs/5.0.0/api/org/junit/jupiter/api/Assumptions.html) de Junit5
+Pour les tests de ObjectManager, nous utilisons [Assumptions.assumeTrue](https://junit.org/junit5/docs/5.0.0/api/org/junit/jupiter/api/Assumptions.html) de Junit5 afin de tester si certain tests (comme la suppression/création de bucket) doit être effectué. Nous utilison pour cela une variable dans un fichier de properties qui nous permet d'activer ou de désactiver tous les tests choisi en mettant la variable à true ou false.
